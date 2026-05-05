@@ -1,0 +1,68 @@
+# ========================
+# 🧱 Maven
+# ========================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+build/
+
+# ========================
+# ☕ Java
+# ========================
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.ear
+
+# ========================
+# 🧠 IntelliJ IDEA
+# ========================
+.idea/
+*.iml
+out/
+
+# ========================
+# 🖥️ OS (Windows / Mac)
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# 🔐 Config sensible
+# ========================
+.env
+.env.*
+*.properties
+application.properties
+
+# ========================
+# 🧪 Reportes de pruebas
+# ========================
+karate-reports/
+surefire-reports/
+test-output/
+
+# ========================
+# 📦 Node (si usas APIs locales)
+# ========================
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ========================
+# 🧾 Logs
+# ========================
+logs/
+*.log
+
+# ========================
+# 🧪 Archivos temporales
+# ========================
+*.tmp
+*.temp
