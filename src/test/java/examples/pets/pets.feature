@@ -1,7 +1,9 @@
 Feature: Create new pets
 
   Scenario: Create a new dog
-    Given url 'http://localhost:3000/pets'
+    Given url baseUrl
+    And print 'La url es : ' , baseUrl
+    And path 'pets'
     And request { "name": "Bingo4", "type": "Perro", "age": 1}
     When method POST
     Then status 201

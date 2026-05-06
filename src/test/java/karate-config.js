@@ -6,13 +6,14 @@ function fn() {
   }
   var config = {
     env: env,
-    myVarName: 'someValue'
+    myVarName: 'someValue',
+    baseUrl: 'http://localhost:3000'
   }
   if (env == 'dev') {
     // customize
     // e.g. config.foo = 'bar';
   } else if (env == 'e2e') {
-    // customize
+    config.baseUrl = 'http://e2e.localhost:3000'
   }
   return config;
 }
